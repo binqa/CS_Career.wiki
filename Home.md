@@ -8,7 +8,7 @@ Those are my view, based on my own experience as SOC/CSIRT analyst and team mana
 The Cyber Security Career Path repository contains quality verified training material/courses/labs that helps you establish and advance your cyber security career based on different tracks. It has been vetted by several cyber security professionals and contribution is publicly open to everyone. 
 
 
-# [System Design 101]  (https://github.com/ByteByteGoHq/system-design-101#system-design-101)
+# [System Design 101](https://github.com/ByteByteGoHq/system-design-101#system-design-101)
 Explain complex systems using visuals and simple terms.
 
 Whether you're preparing for a System Design Interview or you simply want to understand how systems work beneath the surface, we hope this repository will help you achieve that.
